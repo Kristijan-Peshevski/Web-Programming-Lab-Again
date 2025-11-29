@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <title>Book Reservation - Confirmation</title>
+    <style>
+        table, th, td { border: 1px solid black; border-collapse: collapse; padding: 10px; }
+        th { background-color: #4CAF50; color: white; }
+    </style>
+</head>
+<body>
+<h1>Book Reservation - Confirmation</h1>
+<table>
+    <tr><th colspan="2">Your Reservation Status</th></tr>
+    <tr><td><b>Reader Name</b></td> <td th:text="${reservation.readerName}"></td></tr>
+    <tr><td><b>Client IP Address</b></td> <td th:text="${reservation.clientIp}"></td></tr>
+    <tr><td><b>Reservation for Book</b></td> <td th:text="${reservation.bookTitle}"></td></tr>
+    <tr><td><b>Number of copies</b></td> <td th:text="${reservation.numberOfCopies}"></td></tr>
+</table>
+<br/>
+<a href="/books">Back to Books</a>
+</body>
+</html>
